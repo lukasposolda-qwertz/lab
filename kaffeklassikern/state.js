@@ -80,7 +80,7 @@ export function deriveProgress(catalog,collection) {
 export function filteredRoasters(catalog,collection,filters) {
   const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const query=normalize((filters.search||'').trim());
-  return catalog.roasters.filter(r=>r.active && (!filters.region||r.regionId===filters.region) && (!query||normalize(r.name+' '+r.town).includes(query)) && (filters.tab!=='tasted'||collection.records[r.id]?.tasted) && (filters.tab!=='saved'||collection.records[r.id]?.wantToTry) && (!filters.notTasted||!collection.records[r.id]?.tasted)).sort((a,b)=>{
+  return catalog.roasters.filter(r=>r.active && (!filters.region||r.regionId===filters.region) && (!query||normalize(r.name+' '+r.town).includes(query)) && (filters.tab!=='tasted'||collection.records[r.id]?.tasted) && (filters.tab!=='saved'||collection.records[r.id]?.wantToTry) && (!filters.notTasted||!collection.records[r.id]?.tasted) && (!filters.decaf||r.decaf===true)).sort((a,b)=>{
     if(filters.sort==='recent'&&filters.tab==='tasted') {
       const diff=(collection.records[b.id]?.addedAt?Date.parse(collection.records[b.id].addedAt):0)-(collection.records[a.id]?.addedAt?Date.parse(collection.records[a.id].addedAt):0);
       if(diff) return diff;

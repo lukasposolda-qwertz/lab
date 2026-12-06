@@ -5,7 +5,7 @@ const $=s=>document.querySelector(s);
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const externalUrl=value=>{try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?escape(u.href):'';}catch{return '';}};
 let catalog,collection=emptyCollection(),progress,saveFailed=false,storageBlocked=false,detailId=null,discovery=false,previousPick=null,undoAction=null;
-let filters={tab:'all',search:'',region:'',notTasted:false,sort:'alpha',view:'cards'};
+let filters={tab:'all',search:'',region:'',notTasted:false,decaf:false,sort:'alpha',view:'cards'};
 let toastTimer;
 const dialogFocus = new WeakMap();
 const regionName=id=>catalog.regions.find(r=>r.id===id)?.name||'';
@@ -21,7 +21,7 @@ function actionButtons(r,detail=false){
 }
 function card(r){
   const tasted=collection.records[r.id]?.tasted;
-  return `<article class="roaster-card ${tasted?'is-tasted':''}" data-roaster="${r.id}"><button class="photo-button" data-action="detail" data-id="${r.id}" aria-label="View ${escape(r.name)}">${photo(r)}${tasted?'<span class="tasted-overlay">✓ Tasted</span>':''}</button><div class="card-body"><a href="#roaster-${r.id}" class="card-title" data-action="detail" data-id="${r.id}">${escape(r.name)}</a><p class="card-town">${escape(r.town)} <span aria-hidden="true">·</span> ${escape(regionName(r.regionId))}</p><div class="card-actions">${actionButtons(r)}</div></div></article>`;
+  return `<article class="roaster-card ${tasted?'is-tasted':''}" data-roaster="${r.id}"><button class="photo-button" data-action="detail" data-id="${r.id}" aria-label="View ${escape(r.name)}">${photo(r)}${tasted?'<span class="tasted-overlay">✓ Tasted</span>':''}</button><div class="card-body"><a href="#roaster-${r.id}" class="card-title" data-action="detail" data-id="${r.id}">${escape(r.name)}</a><p class="card-town">${escape(r.town)} <span aria-hidden="true">·</span> ${escape(regionName(r.regionId))}${r.decaf?' <span class="decaf-tag" title="Sells decaf coffee">Decaf</span>':''}</p><div class="card-actions">${actionButtons(r)}</div></div></article>`;
 }
 function persist(){
   if(storageBlocked){saveFailed=true;renderSave();return false;}
@@ -45,8 +45,8 @@ function renderOverview(){
 function reviewText(){return catalog.reviewedAt?`Roaster catalogue updated ${new Date(catalog.reviewedAt+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}`:'Baseline prepared 11 Sep 2026 · Review pending';}
 function renderCollection(){
   const matching=filteredRoasters(catalog,collection,filters);
-  $('#results-count').textContent=`${matching.length} matching ${matching.length===1?'roaster':'roasters'}${filters.region?' in '+regionName(filters.region):''}`;
-  $('#clear-filters').hidden=!(filters.search||filters.region||filters.notTasted||filters.tab!=='all');
+  $('#results-count').textContent=`${matching.length} matching ${matching.length===1?'roaster':'roasters'}${filters.decaf?' with decaf':''}${filters.region?' in '+regionName(filters.region):''}`;
+  $('#clear-filters').hidden=!(filters.search||filters.region||filters.notTasted||filters.decaf||filters.tab!=='all');
   $('#sort-label').hidden=filters.tab!=='tasted';
   document.querySelectorAll('[data-action="view"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===filters.view)));
   const region=progress.regions.find(r=>r.id===filters.region);
@@ -99,7 +99,7 @@ function updateTasting(id,desired){
 }
 function toggleSaved(id){const r=catalog.roasters.find(r=>r.id===id);if(!r||collection.records[id]?.tasted)return;const focus=captureFocus();collection=setSaved(collection,id,!collection.records[id]?.wantToTry);persist();renderAll();if(detailId===id)renderDetail();restoreFocus(focus);notify(collection.records[id].wantToTry?'Saved to Want to try':'Removed from Want to try');}
 function applyFilters(){renderOverview();renderCollection();}
-function clearFilters(){filters={...filters,search:'',region:'',tab:'all',notTasted:false,sort:'alpha'};$('#search').value='';$('#region').value='';$('#not-tasted').checked=false;$('#sort').value='alpha';applyFilters();}
+function clearFilters(){filters={...filters,search:'',region:'',tab:'all',notTasted:false,decaf:false,sort:'alpha'};$('#search').value='';$('#region').value='';$('#not-tasted').checked=false;$('#decaf').checked=false;$('#sort').value='alpha';applyFilters();}
 function renderMap(matching){
   const groups=[];
   for(const roaster of matching){
@@ -118,7 +118,7 @@ function mapRow(r){return `<div class="map-list-row"><div><a class="card-title" 
 function renderDetail(){
   const r=catalog.roasters.find(r=>r.id===detailId);if(!r)return;
   const record=collection.records[r.id]||blankRecord();
-  $('#detail-content').innerHTML=`<div class="detail-photo">${photo(r)}</div><div class="detail-inner">${discovery?'<p class="discovery-label">YOUR RANDOM PICK</p>':''}<h2 id="detail-title">${escape(r.name)}</h2><p class="detail-location">${escape(r.town)} · ${escape(regionName(r.regionId))}${!r.active?' · Retired from the active catalogue':''}</p>${discovery?'<div class="discovery-action"><button data-action="discover">Pick another ⤨</button></div>':''}<p class="detail-description">${escape(r.description)}</p><div class="detail-links">${r.active&&externalUrl(r.webshop)?`<a class="shop-link" href="${externalUrl(r.webshop)}" target="_blank" rel="noopener noreferrer">${r.linkKind==='homepage'?'Visit website':'Visit webshop'} ↗</a>`:''}${r.active&&externalUrl(r.instagram)?`<a href="${externalUrl(r.instagram)}" target="_blank" rel="noopener noreferrer">Instagram ↗</a>`:''}</div><div class="detail-actions">${actionButtons(r,true)}</div><div class="tasting-fields"><label><span class="field-label">First tasted <span>· optional</span></span><input id="first-tasted" type="date" value="${escape(record.firstTasted||'')}" aria-describedby="date-help"></label><p id="date-help" class="subtle">Past tastings count. Leave this blank if you don’t remember.</p><label><span class="field-label">Your note <span>· optional, private to your browser</span></span><textarea id="tasting-note" maxlength="5000" placeholder="A coffee you loved, or something to remember…">${escape(record.note)}</textarea></label><p id="note-status" class="subtle" aria-live="polite">${record.note.length} / 5,000 characters · Changes save as you type</p><button class="text-button" data-action="delete-details">Delete note and date</button></div>${r.image&&r.image.origin!=='project-supplied'?`<p class="subtle photo-credit">Photo: ${escape(r.image.attribution)}${r.image.sourcePage?` · <a href="${externalUrl(r.image.sourcePage)}" target="_blank" rel="noopener noreferrer">Source ↗</a>`:''}${r.image.termsUrl?` · <a href="${externalUrl(r.image.termsUrl)}" target="_blank" rel="noopener noreferrer">Licence ↗</a>`:''}. ${escape(r.image.caption||'')}</p>`:''}${r.active?`<p class="subtle"><a href="${externalUrl(r.sourceUrl)}" target="_blank" rel="noopener noreferrer">About this roaster · source ↗</a></p>`:''}${catalog.issueUrl?`<a class="subtle" href="${externalUrl(catalog.issueUrl)}" target="_blank" rel="noopener noreferrer">Report an outdated link ↗</a>`:''}</div>`;
+  $('#detail-content').innerHTML=`<div class="detail-photo">${photo(r)}</div><div class="detail-inner">${discovery?'<p class="discovery-label">YOUR RANDOM PICK</p>':''}<h2 id="detail-title">${escape(r.name)}</h2><p class="detail-location">${escape(r.town)} · ${escape(regionName(r.regionId))}${!r.active?' · Retired from the active catalogue':''}${r.decaf?' <span class="decaf-tag" title="Sells decaf coffee in its webshop">Decaf</span>':''}</p>${discovery?'<div class="discovery-action"><button data-action="discover">Pick another ⤨</button></div>':''}<p class="detail-description">${escape(r.description)}</p><div class="detail-links">${r.active&&externalUrl(r.webshop)?`<a class="shop-link" href="${externalUrl(r.webshop)}" target="_blank" rel="noopener noreferrer">${r.linkKind==='homepage'?'Visit website':'Visit webshop'} ↗</a>`:''}${r.active&&externalUrl(r.instagram)?`<a href="${externalUrl(r.instagram)}" target="_blank" rel="noopener noreferrer">Instagram ↗</a>`:''}</div><div class="detail-actions">${actionButtons(r,true)}</div><div class="tasting-fields"><label><span class="field-label">First tasted <span>· optional</span></span><input id="first-tasted" type="date" value="${escape(record.firstTasted||'')}" aria-describedby="date-help"></label><p id="date-help" class="subtle">Past tastings count. Leave this blank if you don’t remember.</p><label><span class="field-label">Your note <span>· optional, private to your browser</span></span><textarea id="tasting-note" maxlength="5000" placeholder="A coffee you loved, or something to remember…">${escape(record.note)}</textarea></label><p id="note-status" class="subtle" aria-live="polite">${record.note.length} / 5,000 characters · Changes save as you type</p><button class="text-button" data-action="delete-details">Delete note and date</button></div>${r.image&&r.image.origin!=='project-supplied'?`<p class="subtle photo-credit">Photo: ${escape(r.image.attribution)}${r.image.sourcePage?` · <a href="${externalUrl(r.image.sourcePage)}" target="_blank" rel="noopener noreferrer">Source ↗</a>`:''}${r.image.termsUrl?` · <a href="${externalUrl(r.image.termsUrl)}" target="_blank" rel="noopener noreferrer">Licence ↗</a>`:''}. ${escape(r.image.caption||'')}</p>`:''}${r.active?`<p class="subtle"><a href="${externalUrl(r.sourceUrl)}" target="_blank" rel="noopener noreferrer">About this roaster · source ↗</a></p>`:''}${catalog.issueUrl?`<a class="subtle" href="${externalUrl(catalog.issueUrl)}" target="_blank" rel="noopener noreferrer">Report an outdated link ↗</a>`:''}</div>`;
   $('#tasting-note').addEventListener('input',e=>saveDetails('note',e.target.value));
   $('#first-tasted').addEventListener('change',e=>{
     if(e.target.value&&!validDate(e.target.value)){e.target.setCustomValidity('Choose a valid date, or leave it blank.');e.target.reportValidity();return;}
@@ -194,6 +194,7 @@ document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.tar
 $('#search').addEventListener('input',e=>{filters.search=e.target.value;renderCollection();});
 $('#region').addEventListener('change',e=>{filters.region=e.target.value;applyFilters();});
 $('#not-tasted').addEventListener('change',e=>{filters.notTasted=e.target.checked;applyFilters();});
+$('#decaf').addEventListener('change',e=>{filters.decaf=e.target.checked;applyFilters();});
 $('#sort').addEventListener('change',e=>{filters.sort=e.target.value;renderCollection();});
 document.addEventListener('error',e=>{if(e.target.classList?.contains('roaster-photo')){const fallback=document.createElement('div');fallback.className='photo-fallback';fallback.textContent='Photograph unavailable';e.target.replaceWith(fallback);}},true);
 async function init(){

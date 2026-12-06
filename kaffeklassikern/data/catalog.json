@@ -1,8 +1,8 @@
 {
   "version": 1,
   "preparedAt": "2026-09-11",
-  "reviewedAt": "2026-11-07",
-  "reviewNote": "Roaster catalogue updated 7 November 2026.",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Roaster catalogue updated 6 December 2026.",
   "githubUrl": null,
   "issueUrl": null,
   "viewBox": [
@@ -140,7 +140,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "ala-rosteri",
@@ -150,7 +151,7 @@
       "description": "Ala Rosteri is a family-run roastery on the countryside outside Laholm. Johan and Mel built the roastery in a converted farm building, making the business closely tied to the family property where production takes place.",
       "sourceUrl": "https://alarosteri.se/collections/coffee",
       "webshop": "https://alarosteri.se/collections/coffee",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/alarosteri/",
       "x": 164.1,
       "y": 2095.8,
       "active": true,
@@ -163,7 +164,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "ask-kafferosteri",
@@ -186,7 +188,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "balck-coffee",
@@ -209,7 +212,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the latest project-supplied image."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "beanaut-coffee-roasters",
@@ -232,7 +236,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "bergstrands-kafferosteri",
@@ -255,7 +260,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "big-lake-coffee-roasters",
@@ -278,7 +284,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "bjorklunds-kafferosteri",
@@ -301,7 +308,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "blakk-kafferosteri",
@@ -324,7 +332,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "blekinge-coffee",
@@ -347,7 +356,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "boras-kafferosteri",
@@ -370,7 +380,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "budhas-kafferosteri",
@@ -393,7 +404,23 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
+    },
+    {
+      "id": "bunn-kafferosteri",
+      "name": "Bunn Kafferosteri",
+      "town": "Eskilstuna",
+      "regionId": "SE-D",
+      "description": "Bunn Kafferosteri is a specialty roastery and café on Kungsgatan in Eskilstuna. It roasts traceable single-origin and espresso coffee in small batches and ships it across Sweden.",
+      "sourceUrl": "https://www.bunnkafferosteri.se/",
+      "webshop": "https://www.bunnkafferosteri.se/",
+      "instagram": "https://www.instagram.com/bunnkafferosteri/",
+      "x": 416.5,
+      "y": 1698.4,
+      "active": true,
+      "decaf": true,
+      "image": null
     },
     {
       "id": "cafego",
@@ -416,20 +443,21 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "coffea-circulor",
       "name": "Coffea Circulor",
-      "town": "Göteborg",
+      "town": "Arendal, Norway",
       "regionId": "SE-O",
-      "description": "Coffea Circulor is a Gothenburg-based specialty coffee project associated with Ivica Cvetanovski. The business has become known for an unusually experimental and technical approach to coffee selection, processing and brewing, with a strong emphasis on detailed producer and lot information.",
+      "description": "Coffea Circulor is a Norwegian roastery in Arendal. It was listed here in error: its Swedish company handles sales only, and no roasting takes place in Sweden.",
       "sourceUrl": "https://coffeacirculor.com/",
       "webshop": "https://coffeacirculor.com/",
       "instagram": "https://www.instagram.com/coffeacirculor/",
       "x": 77.8,
       "y": 1929.4,
-      "active": true,
+      "active": false,
       "image": {
         "src": "./assets/roasters/coffea-circulor.webp",
         "alt": "Coffea Circulor illustrated logo.",
@@ -462,7 +490,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "cozo-coffee",
@@ -485,7 +514,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "da-matteo",
@@ -508,7 +538,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "drop-coffee-roasters",
@@ -531,7 +562,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the latest project-supplied image."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "fandango-coffee-roasters",
@@ -554,7 +586,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "fika-moose-kafferosteri",
@@ -565,8 +598,8 @@
       "sourceUrl": "https://www.fikamoose.se/",
       "webshop": "https://www.fikamoose.se/",
       "instagram": "https://www.instagram.com/fikamoose/",
-      "x": 221.7,
-      "y": 1826.9,
+      "x": 213.3,
+      "y": 1823.7,
       "active": true,
       "image": {
         "src": "./assets/roasters/fika-moose-kafferosteri.webp",
@@ -577,7 +610,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "gamla-snickeriet-kafferosteri",
@@ -600,7 +634,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "gringo-nordic-coffee-roasters",
@@ -623,7 +658,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the latest project-supplied image."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "gute-rosteri",
@@ -633,7 +669,7 @@
       "description": "Gute Rosteri is a Gotland-based coffee roastery operating from Barlingbo, with additional café and serving activities on the island. The business combines local roasting with a broader hospitality presence on Gotland.",
       "sourceUrl": "https://guterosteri.se/collections/bryggkaffe",
       "webshop": "https://guterosteri.se/collections/bryggkaffe",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/guterosteri/",
       "x": 560.9,
       "y": 1953.3,
       "active": true,
@@ -646,7 +682,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "gashaga-kafferosteri",
@@ -669,7 +706,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "halla-kafferosteri",
@@ -692,7 +730,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "hoga-kusten-kaffe-rosteri",
@@ -715,7 +754,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "i-am-coffee",
@@ -738,7 +778,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "ingaro-rosteri",
@@ -764,6 +805,21 @@
       }
     },
     {
+      "id": "j28-coffee-roasters",
+      "name": "J28 Coffee Roasters",
+      "town": "Umeå",
+      "regionId": "SE-AC",
+      "description": "J28 Coffee Roasters is a specialty roaster and café in Umeå, started in 2022. It sells its own filter and espresso roasts online and by subscription.",
+      "sourceUrl": "https://www.j28coffee.com/",
+      "webshop": "https://www.j28coffee.com/collections/filter-beans",
+      "instagram": "https://www.instagram.com/j28coffeeroasters/",
+      "x": 693.5,
+      "y": 1007.7,
+      "active": true,
+      "decaf": false,
+      "image": null
+    },
+    {
       "id": "johan-and-nystrom",
       "name": "Johan & Nyström",
       "town": "Skogås",
@@ -784,7 +840,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "jarna-rosteri",
@@ -793,7 +850,7 @@
       "regionId": "SE-AB",
       "description": "Järna Rosteri is a small independent roastery based in Järna south of Stockholm. The company roasts coffee locally and sells under its own name.",
       "sourceUrl": "https://www.jarnarosteri.se/",
-      "webshop": "https://www.jarnarosteri.se/",
+      "webshop": "https://j-rna-rosteri.mylla.se/",
       "instagram": "https://www.instagram.com/jarnarosteri/",
       "x": 495.9,
       "y": 1738.5,
@@ -807,7 +864,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "kandb-kafferosteri",
@@ -830,7 +888,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the latest project-supplied image."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "k-w-karlberg-kafferosteri",
@@ -853,7 +912,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "kaffemissionaren",
@@ -876,7 +936,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "kaffero",
@@ -886,7 +947,7 @@
       "description": "Kaffero is a small roastery in Hallsberg run by Noa and Markus. They built the company around roasting their own coffee locally and selling it directly under the Kaffero name.",
       "sourceUrl": "https://kaffero.se/",
       "webshop": "https://kaffero.se/",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/kaffero_se/",
       "x": 315.4,
       "y": 1742.3,
       "active": true,
@@ -899,7 +960,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "kafferosteriet-koppar",
@@ -909,7 +971,7 @@
       "description": "Kafferosteriet Koppar is based in Tyresö and combines a local roasting operation with e-commerce. The company sells freshly roasted coffee directly through its own online store.",
       "sourceUrl": "https://kafferosterietkoppar.se/",
       "webshop": "https://kafferosterietkoppar.se/",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/kafferosterietkoppar/",
       "x": 542.3,
       "y": 1717.7,
       "active": true,
@@ -922,7 +984,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "kafferaven-per-nordby",
@@ -945,7 +1008,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the latest project-supplied image."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "kaffesmak-rosteri",
@@ -955,8 +1019,8 @@
       "description": "Kaffesmak Rosteri is based in Sollefteå and combines coffee roasting with online sales of coffee and equipment. The business serves both coffee buyers and customers looking for brewing-related products.",
       "sourceUrl": "https://kaffesmak.se/",
       "webshop": "https://kaffesmak.se/",
-      "instagram": null,
-      "x": 473.0,
+      "instagram": "https://www.instagram.com/kaffe_smak/",
+      "x": 473,
       "y": 1116.3,
       "active": true,
       "image": {
@@ -968,7 +1032,23 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
+    },
+    {
+      "id": "kahls-kaffe",
+      "name": "Kahls Kaffe",
+      "town": "Västra Frölunda",
+      "regionId": "SE-O",
+      "description": "Kahls Kaffe is a Gothenburg coffee and tea house founded in 1911 that still roasts and blends its own coffee. Roasting and head office are in Högsbo, Västra Frölunda.",
+      "sourceUrl": "https://kahls.se",
+      "webshop": "https://kahls.se/produkter/kategorier/kaffe-ws1000",
+      "instagram": "https://www.instagram.com/kahlskaffe/",
+      "x": 80.9,
+      "y": 1940.6,
+      "active": true,
+      "decaf": true,
+      "image": null
     },
     {
       "id": "kaprifolet",
@@ -991,7 +1071,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "karma-coffee",
@@ -1014,7 +1095,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "kersh-kafferosteri",
@@ -1037,7 +1119,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "kompass-kafferosteri",
@@ -1048,8 +1131,8 @@
       "sourceUrl": "https://www.kompasskafferosteri.se/shop_kompass/",
       "webshop": "https://www.kompasskafferosteri.se/shop_kompass/",
       "instagram": "https://www.instagram.com/kompass_kafferosteri/",
-      "x": 217.3,
-      "y": 2238.4,
+      "x": 220.6,
+      "y": 2236.8,
       "active": true,
       "image": {
         "src": "./assets/roasters/kompass-kafferosteri.webp",
@@ -1060,7 +1143,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "koppi",
@@ -1083,7 +1167,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "kungsholmens-kafferosteri",
@@ -1093,7 +1178,7 @@
       "description": "Kungsholmens Kafferosteri is part of Café Rialto on Svarvargatan on Kungsholmen in Stockholm. It buys green speciality coffee from selected farms around the world and roasts in a traditional drum roaster several times a week, with the roast watched by hand throughout.",
       "sourceUrl": "https://kungsholmenskafferosteri.se/",
       "webshop": "https://kungsholmenskafferosteri.se/webbshop",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/caferialtokungsholmen/",
       "active": true,
       "x": 528.7,
       "y": 1703.8,
@@ -1106,7 +1191,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "la-clara-coffee-roasters",
@@ -1129,7 +1215,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the latest project-supplied image."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "lilla-kafferosteriet",
@@ -1152,7 +1239,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "limhamns-kafferosteri",
@@ -1175,7 +1263,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "love-coffee-roasters",
@@ -1198,7 +1287,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "lykke-kaffegardar",
@@ -1221,7 +1311,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "lofbergs",
@@ -1244,7 +1335,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the latest project-supplied image."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "maggmma-beans",
@@ -1254,7 +1346,7 @@
       "description": "Maggmma Beans is a Västerås-based coffee roastery with a deliberately playful brand style. Its coffees are organised into ranges called BASE, EXPLORE and RARE, and the company also offers subscription sales.",
       "sourceUrl": "https://www.ratsit.se/5595621920-Maggmma_Beans_AB",
       "webshop": "https://joinmaggmma.se/",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/maggmmabeans/",
       "x": 420.6,
       "y": 1663.3,
       "active": true,
@@ -1267,7 +1359,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "morgon-coffee-roasters",
@@ -1290,7 +1383,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "muttley-and-jack-s-coffee-roasters",
@@ -1313,7 +1407,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "oas-roastery",
@@ -1331,6 +1426,21 @@
       "linkKind": "homepage",
       "retiredAt": "2026-09-13",
       "retirementNote": "Removed from the active collection at the project owner’s request; business status not independently confirmed."
+    },
+    {
+      "id": "ombergs-kafferosteri",
+      "name": "Ombergs Kafferosteri",
+      "town": "Ödeshög",
+      "regionId": "SE-E",
+      "description": "Ombergs Kafferosteri is a roastery and café at the foot of Omberg near Lake Vättern. It roasts specialty coffee in 5 kg batches and sells it from the café and its webshop.",
+      "sourceUrl": "https://ombergskafferosteri.se",
+      "webshop": "https://ombergskafferosteri.se/butik",
+      "instagram": "https://www.instagram.com/ombergskafferosteri/",
+      "x": 279.8,
+      "y": 1849,
+      "active": true,
+      "decaf": false,
+      "image": null
     },
     {
       "id": "ostindia-rosteriet",
@@ -1353,7 +1463,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "pascal-cafe-bakery-and-roastery",
@@ -1376,7 +1487,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the latest project-supplied image."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "pennybridge-roasters",
@@ -1386,7 +1498,7 @@
       "description": "Pennybridge Roasters is a coffee and tea roastery in Örebro working from a 155 square metre production facility. It roasts traceable, carefully selected coffees, several of them organic certified, and supplies cafés and workplaces as well as private customers. Consumer sales run through the Kaffemästaren webshop, which shares the company's Örebro address.",
       "sourceUrl": "https://pennybridgeroasters.com/om-oss/",
       "webshop": "https://www.kaffemastaren.se/",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/pennybridgeroasters/",
       "active": true,
       "x": 321.5,
       "y": 1713.1,
@@ -1399,7 +1511,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "quo-coffee",
@@ -1411,7 +1524,7 @@
       "webshop": "https://www.quocoffee.com/coffee",
       "instagram": "https://www.instagram.com/quo.coffee/",
       "x": 51.4,
-      "y": 1895.0,
+      "y": 1895,
       "active": true,
       "image": {
         "src": "./assets/roasters/quo-coffee.webp",
@@ -1422,7 +1535,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "qvarsebo-kaffe",
@@ -1468,7 +1582,22 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
+    },
+    {
+      "id": "riverdam-roastery",
+      "name": "Riverdam Roastery",
+      "town": "Härnösand",
+      "regionId": "SE-Y",
+      "description": "Riverdam Roastery is a small roastery in the Häggdånger area of Härnösand, started in 2025. It sells its own coffee online and by subscription.",
+      "sourceUrl": "https://www.riverdamroastery.se",
+      "webshop": "https://www.riverdamroastery.se/stripe-subscription/",
+      "x": 522.3,
+      "y": 1202.9,
+      "active": true,
+      "decaf": false,
+      "image": null
     },
     {
       "id": "rosteriet-vadstena",
@@ -1491,7 +1620,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "rosthuset",
@@ -1501,7 +1631,7 @@
       "description": "Rosthuset is run by Rolf Nilsson, a former Swedish Air Force pilot who moved into coffee roasting after a 33-year aviation career. He has operated Rosthuset since summer 2017 and handles both roasting and packing himself from the Lidköping operation.",
       "sourceUrl": "https://rosthuset.com/om-oss/",
       "webshop": "https://rosthuset.com/kaffe/",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/rosthuset/",
       "x": 168.3,
       "y": 1821.2,
       "active": true,
@@ -1514,7 +1644,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "rutasoka",
@@ -1524,7 +1655,7 @@
       "description": "Rutasoka is a Gothenburg-based coffee company built around coffees from East Africa that are roasted in Sweden. Its business model connects Swedish roasting with coffee grown by smaller producers in the region.",
       "sourceUrl": "https://rutasoka.com/product-category/kop-kaffe-pa-natet",
       "webshop": "https://rutasoka.com/product-category/kop-kaffe-pa-natet",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/rutasoka_coffee/",
       "x": 84.5,
       "y": 1927.9,
       "active": true,
@@ -1537,7 +1668,23 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
+    },
+    {
+      "id": "ravgrytets-kafferosteri",
+      "name": "Rävgrytets Kafferosteri",
+      "town": "Järvsö",
+      "regionId": "SE-X",
+      "description": "Rävgrytets Kafferosteri roasts coffee in Järvsö in Hälsingland, in new premises with a shop on Kyrkbyvägen. It moved there from Sågmyra and sells its own beans and blends online.",
+      "sourceUrl": "https://www.ravgrytet.se/",
+      "webshop": "https://www.ravgrytet.se/butik/",
+      "instagram": "https://www.instagram.com/ravgrytetskafferosteri/",
+      "x": 392.4,
+      "y": 1346.4,
+      "active": true,
+      "decaf": false,
+      "image": null
     },
     {
       "id": "samson-organic-coffee",
@@ -1560,7 +1707,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "sandby-kafferosteri",
@@ -1583,7 +1731,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "sigtuna-kafferosteri",
@@ -1593,7 +1742,7 @@
       "description": "Sigtuna Kafferosteri is a family roastery operating from a farm in the Knivsta–Sigtuna area. Roasting takes place in an older farm building, making the production operation closely integrated with the property itself.",
       "sourceUrl": "https://www.sigtunakafferosteri.com/",
       "webshop": "https://www.sigtunakafferosteri.com/",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/sigtuna_kafferosteri/",
       "x": 505.9,
       "y": 1651.4,
       "active": true,
@@ -1606,7 +1755,38 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
+    },
+    {
+      "id": "simons-rosteri-och-bageri",
+      "name": "Simons Rosteri & Bageri",
+      "town": "Linköping",
+      "regionId": "SE-E",
+      "description": "Simons Rosteri & Bageri is a café and sourdough bakery on Storgatan in Linköping. The coffee is roasted in the countryside outside the city and sold online at simonsrosteri.se.",
+      "sourceUrl": "https://simonsrosteribageri.se",
+      "webshop": "https://simonsrosteri.se/",
+      "instagram": "https://www.instagram.com/simonsrosteribageri/",
+      "x": 351.5,
+      "y": 1835.8,
+      "active": true,
+      "decaf": false,
+      "image": null
+    },
+    {
+      "id": "skokloster-kafferosteri",
+      "name": "Skokloster Kafferosteri & Café",
+      "town": "Skokloster",
+      "regionId": "SE-C",
+      "description": "Skokloster Kafferosteri is a roastery and café in a former petrol station near Skokloster Castle. It roasts specialty coffee on a FAB 5.0 air roaster and sells it online.",
+      "sourceUrl": "https://skoklosterkafferosteri.se",
+      "webshop": "https://skoklosterkafferosteri.se/",
+      "instagram": "https://www.instagram.com/christianscoffee/",
+      "x": 499,
+      "y": 1650.3,
+      "active": true,
+      "decaf": false,
+      "image": null
     },
     {
       "id": "sloinge-kafferosteri",
@@ -1629,7 +1809,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "smogens-kafferosteri",
@@ -1639,7 +1820,7 @@
       "description": "Smögens Kafferosteri was founded in 2019 by Josef, Marcus and Christopher. The roastery is located on Smögen and operates in an older boathouse environment, tying the business closely to the harbour setting.",
       "sourceUrl": "https://smogenskafferosteri.se/pages/om-oss",
       "webshop": "https://smogenskafferosteri.se/",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/smogenskafferosteri/",
       "x": 28,
       "y": 1843.7,
       "active": true,
@@ -1652,7 +1833,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "solde-kaffe",
@@ -1675,7 +1857,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "solkant-kafferosteri",
@@ -1685,7 +1868,7 @@
       "description": "Solkant Kafferosteri is a small independent roastery based in Mariefred. The business roasts locally and sells under its own name.",
       "sourceUrl": "https://solkantkafferosteri.se/",
       "webshop": "https://solkantkafferosteri.se/collections/all",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/solkantkafferosteri/",
       "x": 469.6,
       "y": 1707.3,
       "active": true,
@@ -1698,7 +1881,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "standout-coffee",
@@ -1721,7 +1905,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "stockholm-roast",
@@ -1744,7 +1929,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "stoked-coffee-roasters",
@@ -1754,7 +1940,7 @@
       "description": "Stoked Coffee Roasters was founded by Grant Reimer, who moved from Santa Cruz, California, to Piteå in 2014. He began roasting coffee in a brewery-related setting before turning the project into a full-time business in 2020. Stoked is now based in the Sundsvall and Matfors area.",
       "sourceUrl": "https://getstoked.coffee/pages/about-us",
       "webshop": "https://getstoked.coffee/",
-      "instagram": null,
+      "instagram": "https://www.instagram.com/stokedcoffeeroasters/",
       "x": 471.9,
       "y": 1240.1,
       "active": true,
@@ -1767,7 +1953,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "svanfeldts-coffee",
@@ -1790,7 +1977,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "swerl-kafferosteri",
@@ -1813,7 +2001,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "tadah-kafferosteri",
@@ -1836,7 +2025,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "the-broker-coffee-roastery",
@@ -1859,7 +2049,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "tornlinds-kafferosteri",
@@ -1871,7 +2062,7 @@
       "webshop": "https://www.tornlindskafferosteri.com/webshop",
       "instagram": "https://www.instagram.com/tornlindskafferosteri/",
       "x": 424.4,
-      "y": 1617.0,
+      "y": 1617,
       "active": true,
       "image": {
         "src": "./assets/roasters/tornlinds-kafferosteri.webp",
@@ -1882,7 +2073,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "uppsala-kafferosteri",
@@ -1905,7 +2097,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "volca-coffee-roaster",
@@ -1917,7 +2110,7 @@
       "webshop": "https://volcacoffee.se/",
       "instagram": "https://www.instagram.com/volca_coffee/",
       "x": 530.3,
-      "y": 1705.0,
+      "y": 1705,
       "active": true,
       "image": {
         "src": "./assets/roasters/volca-coffee-roaster.webp",
@@ -1928,20 +2121,21 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "werme-kafferosteri",
       "name": "Werme kafferosteri",
       "town": "Ystad",
       "regionId": "SE-M",
-      "description": "Werme Kafferosteri is a small roasting operation connected to Gårdshotellet in Ystad. The coffee business forms part of the hotel’s broader food and hospitality activities rather than operating as a large standalone roastery.",
+      "description": "Werme Kafferosteri is a small roastery at Gårdshotellet in Sövestad, north of Ystad. It roasts the coffee served at the hotel and sells it on site, but has no webshop, so it has been retired from the active catalogue.",
       "sourceUrl": "https://gardshotellet.se/",
-      "webshop": "https://gardshotellet.se/",
+      "webshop": "https://gardshotellet.se/kaffe/",
       "instagram": "https://www.instagram.com/wermekafferosteri/",
       "x": 219.5,
       "y": 2229.6,
-      "active": true,
+      "active": false,
       "image": {
         "src": "./assets/roasters/werme-kafferosteri.webp",
         "alt": "Roastery image for Werme kafferosteri.",
@@ -1975,7 +2169,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "ziiip-coffee",
@@ -1998,7 +2193,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the latest project-supplied image."
-      }
+      },
+      "decaf": true
     },
     {
       "id": "are-kafferosteri",
@@ -2021,7 +2217,8 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     },
     {
       "id": "ostra-grevie-kafferosteri",
@@ -2044,8 +2241,10 @@
         "attribution": "Project-supplied source image",
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
-      }
+      },
+      "decaf": false
     }
   ],
-  "legacyIds": {}
+  "legacyIds": {},
+  "decafCheckedAt": "2026-12-06"
 }
