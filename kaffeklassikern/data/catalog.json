@@ -1192,7 +1192,7 @@
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
       },
-      "decaf": false
+      "decaf": true
     },
     {
       "id": "la-clara-coffee-roasters",
