@@ -1,8 +1,8 @@
 {
   "version": 1,
   "preparedAt": "2026-09-11",
-  "reviewedAt": "2026-12-06",
-  "reviewNote": "Roaster catalogue updated 6 December 2026.",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Roaster catalogue updated 7 December 2026.",
   "githubUrl": null,
   "issueUrl": null,
   "viewBox": [
@@ -564,6 +564,29 @@
         "caption": "Prepared from the latest project-supplied image."
       },
       "decaf": false
+    },
+    {
+      "id": "experience-coffee",
+      "name": "Experience Coffee",
+      "town": "Uppsala",
+      "regionId": "SE-C",
+      "description": "Experience Coffee is a small roastery on Bergsbrunnagatan in Uppsala, at the address The Broker Coffee Roastery used. It roasts in small batches, sells its coffee through its own webshop and lets visitors roast their own coffee.",
+      "sourceUrl": "https://www.experiencecoffee.se/services/",
+      "webshop": "https://www.experiencecoffee.se/shop-coffees/",
+      "instagram": "https://www.instagram.com/experiencecoffee.se/",
+      "active": true,
+      "x": 501.7,
+      "y": 1628.2,
+      "image": {
+        "src": "./assets/roasters/experience-coffee.webp",
+        "alt": "Experience Coffee logo.",
+        "fit": "contain",
+        "focalPoint": "50% 50%",
+        "origin": "project-supplied",
+        "attribution": "Project-supplied source image",
+        "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
+        "caption": "Prepared from the roastery's wordmark for the 4:3 card frame."
+      }
     },
     {
       "id": "fandango-coffee-roasters",
@@ -2039,7 +2062,7 @@
       "instagram": "https://www.instagram.com/thebrokercoffee/",
       "x": 501.7,
       "y": 1628.3,
-      "active": true,
+      "active": false,
       "image": {
         "src": "./assets/roasters/the-broker-coffee-roastery.webp",
         "alt": "Roastery image for The Broker Coffee Roastery.",
@@ -2050,7 +2073,9 @@
         "reuseBasis": "Supplied by the project owner; public reuse permission not obtained.",
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
       },
-      "decaf": false
+      "decaf": false,
+      "retiredAt": "2026-12-07",
+      "retirementNote": "Retired: the webshop has had no coffee in stock since autumn 2025, and Experience Coffee now roasts at the same Uppsala address. Closure not confirmed by the business."
     },
     {
       "id": "tornlinds-kafferosteri",
