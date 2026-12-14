@@ -52,7 +52,7 @@
 
   <h2>Reading the map</h2>
   <ul>
-    <li><strong>Shape:</strong> a cup is a café or coffee shop, a croissant is a bakery.</li>
+    <li><strong>Shape:</strong> a cup is a café or coffee shop, a croissant is a bakery, or a food shop that serves specialty coffee.</li>
     <li><strong>Open:</strong> a solid icon with rising steam.</li>
     <li><strong>Closed:</strong> a hollow icon.</li>
     <li><strong>No hours:</strong> a grey icon. These places are on the map, but OpenStreetMap doesn't say when they open.</li>
@@ -69,7 +69,7 @@
   <p>The number next to each filter is how many places carry that tag in OpenStreetMap. Tags are often missing, so a small number doesn't mean few such places exist. A chain is a place with a brand tag in OpenStreetMap, or one that shares its name with such a place, so a few chains may slip through.</p>
 
   <h2>Where the data comes from</h2>
-  <p>Everything comes from <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a>, the free map that anyone can edit. The map picks up places tagged <code>amenity=cafe</code>, <code>shop=coffee</code> or <code>shop=bakery</code> inside the six municipal borders. It is updated from OpenStreetMap every Monday morning; the last update was <span data-fill="updated">recently</span>.</p>
+  <p>Everything comes from <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a>, the free map that anyone can edit. The map picks up places tagged <code>amenity=cafe</code>, <code>shop=coffee</code> or <code>shop=bakery</code> inside the six municipal borders, plus any other place tagged <code>drink:coffee=specialty</code>. It is updated from OpenStreetMap every Monday morning; the last update was <span data-fill="updated">recently</span>.</p>
   <p>Opening hours are read from each place's <code>opening_hours</code> tag, as it describes a normal week:</p>
   <ul>
     <li>Days the hours don't mention count as closed.</li>
