@@ -132,7 +132,9 @@ def fetch():
     query = (f'[out:json][timeout:180];area["name"="Stockholms län"]["admin_level"="4"]->.county;'
              f'rel(area.county)["boundary"="administrative"]["admin_level"="7"]["name"~"^({names}) kommun$"];'
              f'map_to_area->.scope;'
-             f'(nwr["amenity"="cafe"](area.scope);nwr["shop"="coffee"](area.scope);nwr["shop"="bakery"](area.scope););'
+             f'(nwr["amenity"="cafe"](area.scope);nwr["shop"="coffee"](area.scope);nwr["shop"="bakery"](area.scope);'
+             # anything else that serves specialty coffee, e.g. a food shop with a fika corner
+             f'nwr["drink:coffee"~"^special"](area.scope););'
              f'out center meta;')
     body = urllib.parse.urlencode({"data": query}).encode()
     # Overpass servers are often busy (502/504), so try each server a few times before giving up.
@@ -192,7 +194,9 @@ def build(raw):
             continue
         seen.add(key)
         is_cafe = tags.get("amenity") == "cafe" or tags.get("shop") == "coffee"
-        if not is_cafe and tags.get("shop") != "bakery":
+        specialty = tags.get("drink:coffee") in ("specialty", "speciality")
+        # A place that is neither café nor bakery in OSM is still shown (as a bakery) when it serves specialty coffee.
+        if not is_cafe and tags.get("shop") != "bakery" and not specialty:
             continue
         place = {
             "id": f"{element['type']}/{element['id']}",
@@ -202,7 +206,7 @@ def build(raw):
             "kind": "cafe" if is_cafe else "bakery",
             "raw_hours": text(tags, "opening_hours"),
             "hours": parse_hours(tags.get("opening_hours")),
-            "specialty": tags.get("drink:coffee") in ("specialty", "speciality"),
+            "specialty": specialty,
             "outdoor": tags.get("outdoor_seating") in OUTDOOR_YES,
             "brand": text(tags, "brand"),
             "website": web_url(text(tags, "website", "contact:website")),
