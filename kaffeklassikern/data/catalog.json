@@ -1,8 +1,8 @@
 {
   "version": 1,
   "preparedAt": "2026-09-11",
-  "reviewedAt": "2026-12-07",
-  "reviewNote": "Roaster catalogue updated 7 December 2026.",
+  "reviewedAt": "2026-12-22",
+  "reviewNote": "Roaster catalogue updated 22 December 2026.",
   "githubUrl": null,
   "issueUrl": null,
   "viewBox": [
@@ -142,6 +142,21 @@
         "caption": "Prepared from the project-supplied original for the 4:3 card frame."
       },
       "decaf": true
+    },
+    {
+      "id": "a43-coffee",
+      "name": "A43 Coffee",
+      "town": "Göteborg",
+      "regionId": "SE-O",
+      "description": "A43 Coffee is a Gothenburg specialty coffee bar with three cafés, on Avenyn, at NK and at Gamlestadens Fabriker, where it also roasts. It sells its coffee beans online and runs tastings and barista courses.",
+      "sourceUrl": "https://a43.se/",
+      "webshop": "https://a43.se/pages/shop",
+      "instagram": "https://www.instagram.com/a43coffee/",
+      "x": 85.4,
+      "y": 1931.2,
+      "active": true,
+      "decaf": false,
+      "image": null
     },
     {
       "id": "ala-rosteri",
