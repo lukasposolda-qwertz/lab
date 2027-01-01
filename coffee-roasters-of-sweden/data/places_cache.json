@@ -59,6 +59,12 @@
 "town": null,
 "village": null
 },
+"56.0605,12.7053": {
+"city": "Helsingborg",
+"municipality": "Helsingborgs kommun",
+"town": null,
+"village": null
+},
 "56.1941,14.7558": {
 "city": null,
 "municipality": "Karlshamns kommun",
@@ -107,6 +113,12 @@
 "town": null,
 "village": "Lenhovda"
 },
+"57.1709,15.3442": {
+"city": null,
+"municipality": "Uppvidinge kommun",
+"town": "Åseda",
+"village": null
+},
 "57.2755,12.1813": {
 "city": null,
 "municipality": "Varbergs kommun",
@@ -122,6 +134,12 @@
 "57.5649,18.4627": {
 "city": "Visby",
 "municipality": "Gotlands kommun",
+"town": null,
+"village": null
+},
+"57.6572,11.9460": {
+"city": "Göteborg",
+"municipality": "Göteborgs Stad",
 "town": null,
 "village": null
 },
@@ -161,6 +179,12 @@
 "town": null,
 "village": null
 },
+"57.7256,12.0061": {
+"city": "Göteborg",
+"municipality": "Göteborgs Stad",
+"town": null,
+"village": null
+},
 "57.7288,12.0018": {
 "city": "Göteborg",
 "municipality": "Göteborgs Stad",
@@ -189,6 +213,12 @@
 "city": "Göteborg",
 "municipality": "Göteborgs Stad",
 "town": null,
+"village": null
+},
+"57.8064,13.4196": {
+"city": null,
+"municipality": "Ulricehamns kommun",
+"town": "Ulricehamn",
 "village": null
 },
 "57.9873,11.5446": {
@@ -383,6 +413,18 @@
 "town": null,
 "village": "Stallarholmen"
 },
+"59.3724,16.5078": {
+"city": "Eskilstuna",
+"municipality": "Eskilstuna kommun",
+"town": null,
+"village": null
+},
+"59.3771,13.5057": {
+"city": "Karlstad",
+"municipality": "Karlstads kommun",
+"town": null,
+"village": null
+},
 "59.3772,13.5055": {
 "city": "Karlstad",
 "municipality": "Karlstads kommun",
@@ -394,6 +436,12 @@
 "municipality": "Vaxholms kommun",
 "town": null,
 "village": "Oskar-Fredriksborg"
+},
+"59.4519,17.8319": {
+"city": null,
+"municipality": "Sollentuna kommun",
+"town": "Järfälla kommun",
+"village": "Villastaden"
 },
 "59.5625,17.5583": {
 "city": null,
@@ -437,6 +485,12 @@
 "town": null,
 "village": "Vassunda"
 },
+"59.7054,17.6221": {
+"city": null,
+"municipality": "Håbo kommun",
+"town": null,
+"village": "Slottsskogen"
+},
 "59.8543,17.6917": {
 "city": "Uppsala",
 "municipality": "Uppsala kommun",
@@ -465,6 +519,30 @@
 "city": null,
 "municipality": "Säters kommun",
 "town": "Säter",
+"village": null
+},
+"60.6785,17.1569": {
+"city": "Gävle",
+"municipality": "Gävle kommun",
+"town": null,
+"village": null
+},
+"61.3048,17.0770": {
+"city": null,
+"municipality": "Söderhamns kommun",
+"town": "Söderhamn",
+"village": null
+},
+"61.7228,16.1742": {
+"city": null,
+"municipality": "Ljusdals kommun",
+"town": null,
+"village": "Järvsö"
+},
+"62.3909,17.3115": {
+"city": "Sundsvalls Gustav Adolfs district",
+"municipality": "Sundsvalls kommun",
+"town": null,
 "village": null
 },
 "62.3988,17.2543": {
@@ -496,6 +574,12 @@
 "municipality": "Åre kommun",
 "town": null,
 "village": "Åre"
+},
+"63.7912,20.3087": {
+"city": "Umeå",
+"municipality": "Umeå kommun",
+"town": null,
+"village": null
 },
 "63.8266,20.2583": {
 "city": "Umeå",

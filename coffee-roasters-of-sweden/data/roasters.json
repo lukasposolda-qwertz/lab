@@ -1,6 +1,6 @@
 {
- "snapshot": "2026-12-01",
- "osm_base": "2026-12-01T21:51:34Z",
+ "snapshot": "2027-01-01",
+ "osm_base": "2027-01-01T11:41:35Z",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
  "roasters": [
   {
@@ -21,6 +21,23 @@
    "town": "Trollhättan"
   },
   {
+   "id": "node/14297968057",
+   "name": "A43 Coffee",
+   "lat": 57.725599,
+   "lon": 12.006065,
+   "group": "roaster",
+   "kind": [
+    "café"
+   ],
+   "specialty": false,
+   "address": "Textilgatan 11, 415 11 Göteborg",
+   "city": "Göteborg",
+   "website": null,
+   "instagram": "https://www.instagram.com/a43coffee/",
+   "opening_hours": "Mo-Fr 07:30-15:00; Sa,Su 09:00-17:00; PH off",
+   "town": "Göteborg"
+  },
+  {
    "id": "node/14357446097",
    "name": "Ala Rosteri",
    "lat": 56.51256,
@@ -34,6 +51,21 @@
    "instagram": "https://www.instagram.com/alarosteri/",
    "opening_hours": null,
    "town": "Laholm"
+  },
+  {
+   "id": "node/14458693930",
+   "name": "Arvid Nordquist",
+   "lat": 59.451868,
+   "lon": 17.831898,
+   "group": "roaster",
+   "kind": [],
+   "specialty": false,
+   "address": "Enköpingsvägen 100, Järfälla",
+   "city": "Järfälla",
+   "website": null,
+   "instagram": null,
+   "opening_hours": null,
+   "town": "Järfälla"
   },
   {
    "id": "node/14357475544",
@@ -94,7 +126,7 @@
    "city": "Östersund",
    "website": null,
    "instagram": "https://www.instagram.com/biglakecoffee/",
-   "opening_hours": "Mo-We 11:00-17:00, Fr 11:00-17:00",
+   "opening_hours": "Tu-Fr 11:00-17:00; Sa 11:00-15:00",
    "town": "Östersund"
   },
   {
@@ -175,6 +207,24 @@
    "town": "Lycksele"
   },
   {
+   "id": "node/14458727205",
+   "name": "Bunn Kafferosteri",
+   "lat": 59.3724,
+   "lon": 16.50775,
+   "group": "roaster",
+   "kind": [
+    "café",
+    "shop"
+   ],
+   "specialty": true,
+   "address": "Kungsgatan 40 A, 632 17 Eskilstuna",
+   "city": "Eskilstuna",
+   "website": null,
+   "instagram": "https://www.instagram.com/bunnkafferosteri/",
+   "opening_hours": "Mo-Fr 11:00-17:00; Sa 11:00-15:00",
+   "town": "Eskilstuna"
+  },
+  {
    "id": "node/14356709677",
    "name": "Café Rialto och Kungsholmens kafferosteri",
    "lat": 59.33705,
@@ -205,21 +255,6 @@
    "instagram": "https://www.instagram.com/cafego.se/",
    "opening_hours": null,
    "town": "Trelleborg"
-  },
-  {
-   "id": "node/14357475541",
-   "name": "Coffea Circulor",
-   "lat": 57.73837,
-   "lon": 11.90348,
-   "group": "roaster",
-   "kind": [],
-   "specialty": false,
-   "address": "Snorregatan 11, 417 29 Göteborg",
-   "city": "Göteborg",
-   "website": null,
-   "instagram": "https://www.instagram.com/coffeacirculor/",
-   "opening_hours": null,
-   "town": "Göteborg"
   },
   {
    "id": "node/9490028586",
@@ -397,8 +432,23 @@
    "town": "Västerås"
   },
   {
+   "id": "node/14458717169",
+   "name": "Hälsingekaffe",
+   "lat": 61.30478,
+   "lon": 17.07704,
+   "group": "roaster",
+   "kind": [],
+   "specialty": false,
+   "address": "Gamla Stugsundsvägen 27, 826 50 Söderhamn",
+   "city": "Söderhamn",
+   "website": null,
+   "instagram": null,
+   "opening_hours": null,
+   "town": "Söderhamn"
+  },
+  {
    "id": "node/9913356240",
-   "name": "Höga kusten Kaffe Rosteri",
+   "name": "Höga Kusten Kaffe Rosteri",
    "lat": 62.910511,
    "lon": 18.304471,
    "group": "roaster",
@@ -406,11 +456,11 @@
     "shop"
    ],
    "specialty": false,
-   "address": null,
-   "city": null,
+   "address": "Häggvik 109, Nordingrå",
+   "city": "Nordingrå",
    "website": null,
-   "instagram": null,
-   "opening_hours": "Mo-Su 10:00-17:00",
+   "instagram": "https://www.instagram.com/hkkafferosteri/",
+   "opening_hours": "Jun-Aug Mo-Su 10:00-17:00",
    "town": "Nordingrå"
   },
   {
@@ -446,6 +496,23 @@
    "town": "Halmstad"
   },
   {
+   "id": "node/7592576149",
+   "name": "IDO te & kafferosteri",
+   "lat": 62.390905,
+   "lon": 17.311496,
+   "group": "roaster",
+   "kind": [
+    "shop"
+   ],
+   "specialty": false,
+   "address": "Storgatan 16, 852 30 Sundsvall",
+   "city": "Sundsvall",
+   "website": null,
+   "instagram": "https://www.instagram.com/ido.kafferosteri/",
+   "opening_hours": "Mo-Fr 11:00-18:00; Sa 11:00-15:00; Su off",
+   "town": "Sundsvalls Gustav Adolfs district"
+  },
+  {
    "id": "node/14357430294",
    "name": "Ingarö Rosteri",
    "lat": 59.27256,
@@ -459,6 +526,38 @@
    "instagram": "https://www.instagram.com/ingarorosteri/",
    "opening_hours": null,
    "town": "Ingarö"
+  },
+  {
+   "id": "node/14458720010",
+   "name": "J28 Coffee Roasters",
+   "lat": 63.79116,
+   "lon": 20.30874,
+   "group": "roaster",
+   "kind": [
+    "café"
+   ],
+   "specialty": false,
+   "address": "Tegelbruksvägen 18D, 907 42 Umeå",
+   "city": "Umeå",
+   "website": null,
+   "instagram": "https://www.instagram.com/j28coffeeroasters/",
+   "opening_hours": "Tu-Th 12:00-17:00; Fr,Sa 12:00-18:00",
+   "town": "Umeå"
+  },
+  {
+   "id": "way/97454852",
+   "name": "Jacobs Douwe Egberts",
+   "lat": 60.678453,
+   "lon": 17.156923,
+   "group": "roaster",
+   "kind": [],
+   "specialty": false,
+   "address": "Drottninggatan 57, 80310 Gävle",
+   "city": "Gävle",
+   "website": null,
+   "instagram": "https://www.instagram.com/gevaliase/",
+   "opening_hours": null,
+   "town": "Gävle"
   },
   {
    "id": "node/14357430293",
@@ -485,8 +584,8 @@
    "specialty": false,
    "address": "Fabriksstråket 38, 433 76 Jonsered",
    "city": "Jonsered",
-   "website": {},
-   "instagram": null,
+   "website": null,
+   "instagram": "https://www.instagram.com/jonsereds_kafferosteri/",
    "opening_hours": null,
    "town": "Jonsered"
   },
@@ -613,6 +712,21 @@
    "instagram": "https://www.instagram.com/kaffe_smak/",
    "opening_hours": null,
    "town": "Sollefteå"
+  },
+  {
+   "id": "way/81660929",
+   "name": "Kahls Kaffe",
+   "lat": 57.657205,
+   "lon": 11.945972,
+   "group": "roaster",
+   "kind": [],
+   "specialty": false,
+   "address": "Beatrice Lesslies Gata 18, 421 31 Västra Frölunda",
+   "city": "Västra Frölunda",
+   "website": null,
+   "instagram": "https://www.instagram.com/kahlskaffe/",
+   "opening_hours": null,
+   "town": "Göteborg"
   },
   {
    "id": "node/14357475540",
@@ -777,6 +891,21 @@
    "town": "Stockholm"
   },
   {
+   "id": "way/80278038",
+   "name": "Löfbergs Lila",
+   "lat": 59.377146,
+   "lon": 13.505716,
+   "group": "roaster",
+   "kind": [],
+   "specialty": false,
+   "address": "Tolagsgatan 2, Karlstad",
+   "city": "Karlstad",
+   "website": null,
+   "instagram": null,
+   "opening_hours": null,
+   "town": "Karlstad"
+  },
+  {
    "id": "node/5313747301",
    "name": "Löfbergs Rosteri & Kaffebar",
    "lat": 59.377231,
@@ -790,7 +919,7 @@
    "city": "Karlstad",
    "website": null,
    "instagram": "https://www.instagram.com/lofbergs/",
-   "opening_hours": "Mo-Fr 07:00-17:00; Sa 10:00-16:00",
+   "opening_hours": "Mo-Fr 07:30-17:00; Sa 10:00-16:00; Su 10:00-15:00",
    "town": "Karlstad"
   },
   {
@@ -822,12 +951,12 @@
    "city": "Göteborg",
    "website": null,
    "instagram": "https://www.instagram.com/morgoncoffeeroasters/",
-   "opening_hours": "Mo-Fr 09:00-16:00",
+   "opening_hours": "Mo-Fr 08:00-16:00",
    "town": "Göteborg"
   },
   {
    "id": "node/8783633450",
-   "name": "Mutley and Jack",
+   "name": "Muttley & Jack's",
    "lat": 59.39808,
    "lon": 18.437556,
    "group": "roaster",
@@ -1002,6 +1131,23 @@
    "town": "Göteborg"
   },
   {
+   "id": "node/14458739101",
+   "name": "Rävgrytets Kafferosteri",
+   "lat": 61.722827,
+   "lon": 16.174229,
+   "group": "roaster",
+   "kind": [
+    "shop"
+   ],
+   "specialty": false,
+   "address": "Kyrkbyvägen 10, 827 51 Järvsö",
+   "city": "Järvsö",
+   "website": null,
+   "instagram": "https://www.instagram.com/ravgrytetskafferosteri/",
+   "opening_hours": null,
+   "town": "Järvsö"
+  },
+  {
    "id": "node/14357446093",
    "name": "Samson Organic Coffee",
    "lat": 57.53503,
@@ -1047,6 +1193,23 @@
    "town": "Knivsta"
   },
   {
+   "id": "way/212713468",
+   "name": "Skokloster Kafferosteri & Café",
+   "lat": 59.705369,
+   "lon": 17.622064,
+   "group": "roaster",
+   "kind": [
+    "café"
+   ],
+   "specialty": true,
+   "address": "Skoklostervägen 96, 746 96 Skokloster",
+   "city": "Skokloster",
+   "website": null,
+   "instagram": null,
+   "opening_hours": "Mo-Fr 09:00-20:00;Sa-Su 10:00-20:00",
+   "town": "Skokloster"
+  },
+  {
    "id": "way/641152688",
    "name": "Slöinge Kafferosteri",
    "lat": 56.852647,
@@ -1062,6 +1225,23 @@
    "instagram": "https://www.instagram.com/sloinge_kafferosteri/",
    "opening_hours": null,
    "town": "Slöinge"
+  },
+  {
+   "id": "node/14458699791",
+   "name": "Smålands Kafferosteri",
+   "lat": 57.1709,
+   "lon": 15.344227,
+   "group": "roaster",
+   "kind": [
+    "shop"
+   ],
+   "specialty": false,
+   "address": "Olofsgatan 7, 364 30 Åseda",
+   "city": "Åseda",
+   "website": null,
+   "instagram": null,
+   "opening_hours": null,
+   "town": "Åseda"
   },
   {
    "id": "node/14357475537",
@@ -1107,6 +1287,21 @@
    "instagram": "https://www.instagram.com/solkantkafferosteri/",
    "opening_hours": null,
    "town": "Mariefred"
+  },
+  {
+   "id": "way/309123237",
+   "name": "Stadens Kaffe",
+   "lat": 57.806398,
+   "lon": 13.419589,
+   "group": "roaster",
+   "kind": [],
+   "specialty": false,
+   "address": "Alängsgatan 2",
+   "city": null,
+   "website": null,
+   "instagram": "https://www.instagram.com/stadenskaffe/",
+   "opening_hours": null,
+   "town": "Ulricehamn"
   },
   {
    "id": "node/14357430285",
@@ -1308,6 +1503,21 @@
    "instagram": "https://www.instagram.com/ziiipcoffee/",
    "opening_hours": null,
    "town": "Skogås"
+  },
+  {
+   "id": "way/172586641",
+   "name": "Zoégas",
+   "lat": 56.060537,
+   "lon": 12.705269,
+   "group": "roaster",
+   "kind": [],
+   "specialty": false,
+   "address": "Ängelholmsvägen 25, 254 53 Helsingborg",
+   "city": "Helsingborg",
+   "website": null,
+   "instagram": "https://www.instagram.com/zoegaskaffe/",
+   "opening_hours": null,
+   "town": "Helsingborg"
   },
   {
    "id": "node/6343703454",
